@@ -1,0 +1,8 @@
+streamlit>=1.50
+pandas
+numpy
+scikit-learn
+joblib
+altair
+# Opsional: mengaktifkan tombol "Unduh grafik (PNG)". Tanpa ini, tombolnya menjadi unduhan data grafik (CSV).
+# vl-convert-python
